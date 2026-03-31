@@ -1,0 +1,68 @@
+@use 'variaveis' as *;
+@use 'mixins' as *;
+
+// GRID SERVIÇOS
+
+.services {
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: $espacamento-padrao;
+    }
+}
+
+// CARD
+
+.card {
+    background-color: $cor-card;
+    padding: calc($espacamento-padrao * 2);
+    text-align: center;
+    border-radius: 10px;
+}
+
+// DEPOIMENTOS
+
+.testimonials {
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: $espacamento-padrao;
+    }
+}
+
+.testimonial {
+    flex: 1 1 300px;
+    background-color: $cor-card-secundario;
+    padding: $espacamento-padrao;
+    border-radius: 8px;
+
+    &__author {
+        display: block;
+        margin-top: calc($espacamento-padrao / 2);
+        font-weight: bold;
+    }
+}
+
+// FORMULÁRIO
+
+.contact {
+    &__info {
+        margin-bottom: $espacamento-padrao;
+    }
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: $espacamento-padrao;
+
+    &__input,
+    &__textarea {
+        padding: 0.8rem;
+        font-size: 1rem;
+    }
+
+    &__button {
+        @include botao($cor-primaria, $cor-texto);
+    }
+}

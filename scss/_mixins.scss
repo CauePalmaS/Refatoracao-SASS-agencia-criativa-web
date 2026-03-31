@@ -1,0 +1,17 @@
+// MIXINS
+
+// Flex centralizado
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+// Botão padrão
+@mixin botao($bg: #111, $color: #fff) {
+    padding: 0.8rem;
+    background-color: $bg;
+    color: $color;
+    border: none;
+    cursor: pointer;
+}

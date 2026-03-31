@@ -1,0 +1,53 @@
+@use 'variaveis' as *;
+@use 'mixins' as *;
+
+// HEADER
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $espacamento-padrao calc($espacamento-padrao * 5);
+    background-color: $cor-primaria;
+    color: $cor-texto;
+
+    &__logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+}
+
+// NAV
+
+.nav {
+    &__list {
+        display: flex;
+        list-style: none;
+        gap: calc($espacamento-padrao * 1.5);
+    }
+
+    &__link {
+        text-decoration: none;
+        color: $cor-texto;
+    }
+}
+
+// BANNER
+
+.banner {
+    height: 80vh;
+    background: $cor-gradiente;
+    text-align: center;
+    padding: calc($espacamento-padrao * 2);
+
+    @include flex-center;
+    flex-direction: column;
+
+    &__title {
+        font-size: 2.5rem;
+    }
+
+    &__text {
+        font-size: 1.2rem;
+    }
+}

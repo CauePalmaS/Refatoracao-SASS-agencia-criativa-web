@@ -1,0 +1,25 @@
+@use 'variaveis' as *;
+
+// RESET + BASE
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: $fonte-padrao;
+    line-height: 1.6;
+}
+
+// Classe reutilizável
+.section {
+    padding: $espacamento-grande calc($espacamento-grande * 2.5);
+
+    &__title {
+        margin-bottom: calc($espacamento-padrao * 1);
+    }
+}
